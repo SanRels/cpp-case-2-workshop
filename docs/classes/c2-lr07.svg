@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="592" viewBox="0 0 1200 592" role="img" aria-labelledby="title desc">
+<title id="title">Диаграмма классов эмулятора C2. ЛР 7</title>
+<desc id="desc">Функция main читает строки, вызывает Parser, затем при успехе Validator и в любом случае Logger. Результат имеет признак успеха, значение и причину отказа.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 6L1 11" fill="none" stroke="#264760" stroke-width="2"/></marker></defs>
+<rect x="16" y="14" width="1168" height="92" stroke="#264760" stroke-width="2" fill="white"/>
+<rect x="17" y="15" width="1166" height="44" fill="#eef4f7"/>
+<path d="M16 59L1184 59" stroke="#264760" stroke-width="2" fill="none" />
+<text x="600" y="45" text-anchor="middle" font-size="23" font-family="DejaVu Sans,sans-serif" font-weight="bold" fill="#172f45">main   ·   функция управления</text>
+<text x="600" y="90" text-anchor="middle" font-size="22" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">Читает строку из файла или с консоли. Вызывает методы в указанном порядке.</text>
+<path d="M50 107L50 177" stroke="#264760" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="70" y="150" text-anchor="start" font-size="22" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">1. Разбор строки</text>
+<rect x="16" y="180" width="376" height="98" stroke="#264760" stroke-width="2" fill="white"/>
+<rect x="17" y="181" width="374" height="44" fill="#e5f1f5"/>
+<path d="M16 225L392 225" stroke="#264760" stroke-width="2" fill="none" />
+<text x="204" y="211" text-anchor="middle" font-size="24" font-family="DejaVu Sans,sans-serif" font-weight="bold" fill="#172f45">Parser</text>
+<text x="204" y="260" text-anchor="middle" font-size="19" font-family="DejaVu Sans Mono,monospace" font-weight="normal" fill="#172f45">+ parse(line: string): Result</text>
+<path d="M50 279L50 356" stroke="#264760" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="68" y="324" text-anchor="start" font-size="21" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">возвращает Result</text>
+<path d="M446 107L446 177" stroke="#264760" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="466" y="150" text-anchor="start" font-size="22" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">2. Если разбор успешен</text>
+<rect x="412" y="180" width="376" height="98" stroke="#264760" stroke-width="2" fill="white"/>
+<rect x="413" y="181" width="374" height="44" fill="#e5f1f5"/>
+<path d="M412 225L788 225" stroke="#264760" stroke-width="2" fill="none" />
+<text x="600" y="211" text-anchor="middle" font-size="24" font-family="DejaVu Sans,sans-serif" font-weight="bold" fill="#172f45">Validator</text>
+<text x="600" y="260" text-anchor="middle" font-size="19" font-family="DejaVu Sans Mono,monospace" font-weight="normal" fill="#172f45">+ check(value: int): Result</text>
+<path d="M446 279L446 356" stroke="#264760" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="464" y="324" text-anchor="start" font-size="21" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">возвращает Result</text>
+<path d="M842 107L842 177" stroke="#264760" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="862" y="150" text-anchor="start" font-size="22" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">3. Печать ответа</text>
+<rect x="808" y="180" width="376" height="98" stroke="#264760" stroke-width="2" fill="white"/>
+<rect x="809" y="181" width="374" height="44" fill="#e5f1f5"/>
+<path d="M808 225L1184 225" stroke="#264760" stroke-width="2" fill="none" />
+<text x="996" y="211" text-anchor="middle" font-size="24" font-family="DejaVu Sans,sans-serif" font-weight="bold" fill="#172f45">Logger</text>
+<text x="996" y="260" text-anchor="middle" font-size="19" font-family="DejaVu Sans Mono,monospace" font-weight="normal" fill="#172f45">+ print(result: Result): void</text>
+<path d="M842 279L842 356" stroke="#264760" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="860" y="324" text-anchor="start" font-size="21" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">читает Result</text>
+<rect x="16" y="359" width="1168" height="101" stroke="#264760" stroke-width="2" fill="white"/>
+<rect x="17" y="360" width="1166" height="44" fill="#e8f3ec"/>
+<path d="M16 404L1184 404" stroke="#264760" stroke-width="2" fill="none" />
+<text x="600" y="390" text-anchor="middle" font-size="23" font-family="DejaVu Sans,sans-serif" font-weight="bold" fill="#172f45">Result   ·   структура</text>
+<text x="204" y="441" text-anchor="middle" font-size="22" font-family="DejaVu Sans Mono,monospace" font-weight="normal" fill="#172f45">+ ok: bool</text>
+<text x="600" y="441" text-anchor="middle" font-size="22" font-family="DejaVu Sans Mono,monospace" font-weight="normal" fill="#172f45">+ value: int</text>
+<text x="996" y="441" text-anchor="middle" font-size="22" font-family="DejaVu Sans Mono,monospace" font-weight="normal" fill="#172f45">+ reason: string</text>
+<text x="16" y="505" text-anchor="start" font-size="20" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">Пунктирная стрелка означает использование. Знак «+» обозначает открытый метод или поле.</text>
+<text x="16" y="539" text-anchor="start" font-size="20" font-family="DejaVu Sans,sans-serif" font-weight="normal" fill="#172f45">Тип string обозначает std::string. Параметры line и result в коде передаются по константной ссылке.</text>
+</svg>
