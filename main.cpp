@@ -7,7 +7,7 @@ int main() {
 
     // Считаем все строки, даже пустые. Их содержимое пока не проверяем.
     while (std::getline(std::cin, line)) {
-        std::cout << "RAW: " << line << '\n';
+        std::cout << "INPUT: " << line << '\n';
         ++count;
     }
 
