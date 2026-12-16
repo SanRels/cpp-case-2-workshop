@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="470" viewBox="0 0 1060 470" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif" fill="#162e45">
+  <title id="title">A-0. Контекст обработки сообщений LEVEL</title>
+  <desc id="description">Слева поступают строки. Сверху заданы правила кейса C2. Снизу показаны оператор и программа, справа — журнал результатов.</desc>
+  <defs>
+    <marker id="data" orient="auto" markerWidth="7" markerHeight="7" refX="7" refY="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#183c60"/></marker>
+    <marker id="rule" orient="auto" markerWidth="7" markerHeight="7" refX="7" refY="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#09685d"/></marker>
+    <marker id="tool" orient="auto" markerWidth="7" markerHeight="7" refX="7" refY="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#505570"/></marker>
+  </defs>
+  <rect width="1060" height="470" fill="white"/>
+  <g text-anchor="middle">
+    <text x="530" y="37" font-size="26" font-weight="bold">A-0. Обработка сообщений LEVEL</text>
+    <text x="530" y="92" font-size="21" font-weight="bold" fill="#09685d">Управление: правила C2</text>
+    <text x="530" y="120" font-size="20">Формат строки, границы и вид ответа</text>
+    <path d="M530 132 V184" stroke="#09685d" stroke-width="2.6" marker-end="url(#rule)"/>
+    <rect x="332" y="185" width="396" height="134" fill="#f1f7fc" stroke="#183c60" stroke-width="2.6"/>
+    <text x="530" y="241" font-size="25" font-weight="bold">Обработать сообщения</text>
+    <text x="530" y="273" font-size="25" font-weight="bold">об уровне</text>
+    <text x="701" y="307" font-size="20" font-weight="bold" fill="#183c60">A0</text>
+    <text x="169" y="236" font-size="21" font-weight="bold">I1. Входные строки</text>
+    <path d="M21 252 H331" stroke="#183c60" stroke-width="2.6" marker-end="url(#data)"/>
+    <text x="169" y="283" font-size="20" font-family="Consolas, monospace">LEVEL;100</text>
+    <text x="883" y="236" font-size="21" font-weight="bold">O1. Журнал результатов</text>
+    <path d="M729 252 H1041" stroke="#183c60" stroke-width="2.6" marker-end="url(#data)"/>
+    <text x="883" y="283" font-size="20" font-family="Consolas, monospace">OK 100</text>
+    <path d="M407 389 V320" stroke="#505570" stroke-width="2.6" marker-end="url(#tool)"/>
+    <path d="M646 389 V320" stroke="#505570" stroke-width="2.6" marker-end="url(#tool)"/>
+    <g fill="#505570" font-size="21" font-weight="bold">
+      <text x="407" y="419">M1. Оператор</text>
+      <text x="646" y="419">M2. Программа C++17</text>
+    </g>
+  </g>
+</svg>

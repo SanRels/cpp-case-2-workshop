@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="390" viewBox="0 0 830 390" role="img" aria-labelledby="name description" xml:lang="ru">
+  <title id="name">Кейс C2. Варианты использования</title>
+  <desc id="description">Оператор проверяет показания уровня. При ошибке он дополнительно получает причину отказа.</desc>
+  <rect width="830" height="390" fill="#ffffff"/>
+  <rect x="215" y="15" width="597" height="359" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <g fill="#172e4b" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle">
+    <text x="513" y="51" font-weight="bold">C2 · Проверка уровня</text>
+    <g fill="none" stroke="#243449" stroke-width="3" stroke-linecap="round">
+      <circle cx="94" cy="90" r="16"/>
+      <path d="M94 106V158 M62 123H126 M94 158L70 192 M94 158L118 192"/>
+    </g>
+    <text x="94" y="224">Оператор</text>
+    <path d="M126 123H307" fill="none" stroke="#334155" stroke-width="2"/>
+    <ellipse cx="513" cy="123" rx="206" ry="48" stroke="#185580" stroke-width="2" fill="#e1f1fc"/>
+    <text x="513" y="130">Проверить показания уровня</text>
+    <ellipse cx="513" cy="302" rx="206" ry="48" stroke="#97601e" stroke-width="2" fill="#fff3db"/>
+    <text x="513" y="309">Получить причину отказа</text>
+    <path d="M513 254V172" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" fill="none"/>
+    <path d="M505 185L513 172L521 185" fill="none" stroke="#334155" stroke-width="2"/>
+    <g font-size="16" text-anchor="start">
+      <text x="533" y="208">«extend»</text>
+      <text x="533" y="232">[обнаружена ошибка]</text>
+    </g>
+  </g>
+</svg>
