@@ -6,3 +6,12 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(workshop main.cpp)
+
+add_executable(level level.cpp)
+
+enable_testing()
+add_test(NAME c2
+    COMMAND ${CMAKE_COMMAND}
+        "-DWORKSHOP=$<TARGET_FILE:workshop>"
+        "-DLEVEL=$<TARGET_FILE:level>"
+        -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/check.cmake")
